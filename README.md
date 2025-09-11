@@ -1,4 +1,3 @@
-````markdown
 # 🛡️ Threat Intelligence Dashboard
 
 A visually rich, SOC-style dashboard for monitoring and analyzing Indicators of Compromise (IOCs) — built with **Next.js**, **TypeScript**, **TailwindCSS**, **Zustand**, and **Recharts**.  
@@ -10,8 +9,7 @@ This project simulates a real-world Security Operations Center (SOC) tool, featu
 
 Here’s how the dashboard looks in action:  
 
-![Project Screenshot](./assets/dashboard-preview.png)  
-*(Replace this with your actual screenshot path — e.g. `/public/preview.png` or a hosted image link)*
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ab6c83e2-5635-4c78-911a-0e675e40eef3" />
 
 ---
 
@@ -25,7 +23,7 @@ Here’s how the dashboard looks in action:
 7. [IOC Analytics Sidebar](#ioc-analytics-sidebar)  
 8. [Charts & Visualizations](#charts--visualizations)  
 9. [Customization](#customization)  
-10. [Future Enhancements](#future-enhancements)  
+10. [Data Management](#datamanagement)  
 
 ---
 
@@ -143,26 +141,22 @@ It includes: bar chart, pie charts, line graph, and stacked area chart for IOC t
 
 ---
 
-## Future Enhancements
+## ⚙️ Configuration
 
-* Live API integration (AbuseIPDB, urlscan.io, VirusTotal)
-* Authentication & role-based access
-* IOC detail drawer with full metadata
-* Export charts as PNG/PDF
-* Severity-based visualizations
+### Auto Refresh Settings
+- **Interval**: 120 sec
+- **Toggle**: Enable/disable automatic refresh
+- **Manual Refresh**: Always available via button
 
----
-
-## 📜 License
-
-MIT License — free to use and adapt.
-
-```
-
----
-
-👉 I’ve placed the **image section right under "🚀 Project Preview"** where you can upload your screenshot (<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/54935be1-b6f7-4539-bc6d-80dec595359c" />
-). 
-```
+### Display Options
+- **Dark Mode**: System preference or manual toggle
+- **Items Per Page**: 10, 25, 50, or 100 items
+- **Sorting**: Multiple sort options with ascending/descending
+- **Toggle**: APi and Manual to data fetch
+  
+### Data Management
+- **Export**: JSON and CSV formats
+- **Clear Data**: Remove all stored IOCs
+- **Persistence**: Settings saved in localStorage
 
 ---
