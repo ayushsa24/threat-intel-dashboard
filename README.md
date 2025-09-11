@@ -22,7 +22,7 @@ This project simulates a real-world Security Operations Center (SOC) tool, featu
 
 ## Overview
 
-The **Threat Intelligence Dashboard** is designed for security analysts to visualize IOC activity in real-time or from curated datasets.  
+The Threat Intelligence Dashboard is designed for security analysts to visualize IOC activity in real-time or from curated datasets.  
 It supports multiple IOC types:
 - IP addresses
 - URLs
@@ -30,7 +30,7 @@ It supports multiple IOC types:
 - Subnets
 - File hashes
 
-The dashboard is **fully client-side** for demo purposes, using **manual IOC data** instead of live API calls.  
+The dashboard is fully client-side for demo purposes, using **manual IOC data** instead of live API calls.  
 This makes it ideal for:
 - UI/UX prototyping
 - Security training demos
@@ -40,9 +40,9 @@ This makes it ideal for:
 
 ## Features
 
-- **IOC Table View**: Filterable, exportable list of IOCs.
-- **Manual Data Mode**: No external API calls — all data comes from `src/data/iocs.ts`.
-- **IOC Analytics Sidebar**:
+- IOC Table View: Filterable, exportable list of IOCs.
+- Manual Data Mode: No external API calls — all data comes from `src/data/iocs.ts`.
+- IOC Analytics Sidebar:
   - Slide-in panel with charts
   - Bar chart: IOC counts by type
   - Two pie charts: distribution by type & source
@@ -56,13 +56,13 @@ This makes it ideal for:
 
 ## Tech Stack
 
-- **Framework**: [Next.js](https://nextjs.org/) (App Router)
-- **Language**: TypeScript
-- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
-- **Styling**: [TailwindCSS](https://tailwindcss.com/)
-- **Charts**: [Recharts](https://recharts.org/)
-- **Icons**: [lucide-react](https://lucide.dev/)
-- **Notifications**: [react-hot-toast](https://react-hot-toast.com/)
+- Framework: [Next.js](https://nextjs.org/) (App Router)
+- Language: TypeScript
+- State Management: [Zustand](https://github.com/pmndrs/zustand)
+- Styling: [TailwindCSS](https://tailwindcss.com/)
+- Charts: [Recharts](https://recharts.org/)
+- Icons: [lucide-react](https://lucide.dev/)
+- Notifications: [react-hot-toast](https://react-hot-toast.com/)
 
 ---
 
@@ -187,7 +187,7 @@ The sidebar is a **slide-in panel** triggered by the "Open Analytics" button in 
 
 ---
 
-## Future Enhancements
+## Features
 
 - Live API integration (AbuseIPDB, urlscan.io, VirusTotal)
 - Authentication & role-based access
